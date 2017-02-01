@@ -10,3 +10,6 @@
 * HexViewer
 
 ***
+
+## Reference
+* http://www.redblobgames.com/grids/hexagons/
