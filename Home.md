@@ -1,6 +1,6 @@
 Usage
 1. Include "HexInclude.h"
-2. Make Grid
+1. Make Grid
 
 Example
 * HexViewer
